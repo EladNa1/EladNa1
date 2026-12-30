@@ -28,6 +28,7 @@ I turn customer needs into working technology, from requirements to production.
 - **[Media Streaming Database](https://github.com/EladNa1/Database-Management-Final-Project)**: relational design in SQL and a Django web app
 - **[Flight Departures Forecasting](https://github.com/EladNa1/Time_Series_Project)**: time series analysis of international flights from the US, 1990-2020
 
-## Contact
+## Let's Connect
 
-[eladna97@gmail.com](mailto:eladna97@gmail.com)
+- **LinkedIn:** [elad-nachalieli](https://www.linkedin.com/in/elad-nachalieli-456776288)
+- **Email:** [eladna97@gmail.com](mailto:eladna97@gmail.com)

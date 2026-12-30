@@ -1,12 +1,12 @@
 # Hi, I'm Elad Nachalieli
 
-**Full Stack, AI & BI Developer** · Systems Engineering graduate, Technion (Cum Laude)
+**Full Stack, AI & BI Developer** · Information Systems Engineering graduate, Technion (Cum Laude)
 
 I turn customer needs into working technology, from requirements to production.
 
 ## Experience
 
-- **BI:** developing BI reports and dashboards
+- **BI:** developing BI reports and dashboards, including Tableau
 - **Solution design:** defining customer needs and implementing them as technological solutions
 - **Full Stack & AI:** building websites and AI agents that run in production
 
@@ -16,7 +16,9 @@ I turn customer needs into working technology, from requirements to production.
 |---|---|
 | **Full Stack** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, Python, FastAPI, Django |
 | **AI** | AI agents, RAG, LangChain, OpenAI API, Gemini API, Pinecone |
-| **BI & Data** | SQL, pandas, NumPy, scikit-learn, statsmodels, Prophet, Matplotlib, Seaborn |
+| **BI & Data** | Tableau, pandas, NumPy, scikit-learn, statsmodels, Prophet, Matplotlib, Seaborn |
+| **Databases** | SQL, Microsoft SQL Server, PostgreSQL, SAP HANA |
+| **SAP** | SAP ERP, SAP BW |
 | **More** | Java, Streamlit, GitHub Actions, Vercel, Git |
 
 ## Selected projects

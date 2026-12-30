@@ -1,8 +1,14 @@
 # Hi, I'm Elad Nachalieli
 
-**Full Stack, AI & BI Developer** · Student at the Technion
+**Full Stack, AI & BI Developer** · Systems Engineering graduate, Technion (Cum Laude)
 
-I build web applications, AI agents and data analysis projects, from the database to the interface.
+I turn customer needs into working technology, from requirements to production.
+
+## Experience
+
+- **BI:** developing BI reports and dashboards
+- **Solution design:** defining customer needs and implementing them as technological solutions
+- **Full Stack & AI:** building websites and AI agents that run in production
 
 ## Technologies
 
